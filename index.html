@@ -37,36 +37,49 @@
     @keyframes holiday-fall{0%{transform:translate3d(0,-25px,0)}50%{transform:translate3d(var(--drift),50vh,0)}100%{transform:translate3d(0,calc(100vh + 50px),0)}}
     .holiday-toggle{font:inherit;font-size:12px;color:var(--muted);background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:6px 10px;cursor:pointer}
     body.holiday-paused .holiday-lights,body.holiday-paused .holiday-snow{display:none}
-    body[data-holiday="christmas"] .hero{background:radial-gradient(ellipse at 12% 15%,#2d8c4920,transparent 45%),radial-gradient(ellipse at 88% 15%,#d8434320,transparent 45%)}
+    body[data-holiday="christmas"] #software{background:radial-gradient(ellipse at 12% 15%,#2d8c4920,transparent 45%),radial-gradient(ellipse at 88% 15%,#d8434320,transparent 45%)}
     @media(prefers-reduced-motion:reduce){.holiday-bulb{animation:none}.holiday-snow{display:none}}
+
+    /* Software-first homepage */
+    .nav.shell{width:calc(100% - 56px);max-width:1600px;min-height:132px;gap:26px;justify-content:flex-start}
+    .brand{flex:0 1 260px;min-width:140px}
+    .brand img{width:100%;height:110px;object-fit:contain;object-position:left center;border-radius:0}
+    .brand-slogan{margin:0;font-size:clamp(22px,2.5vw,38px);line-height:1.12;letter-spacing:-.045em;white-space:nowrap}
+    .navlinks{margin-left:auto;gap:22px;white-space:nowrap}
+    #software{padding-top:32px;padding-bottom:36px;scroll-margin-top:155px}
+    #software .section-heading{margin:0 auto 22px;text-align:center;max-width:800px}
+    #software h2{margin:0 0 5px;font-size:clamp(26px,3vw,36px)}
+    #software .project-image{aspect-ratio:auto;height:210px;padding:14px}
+    #software .project-image img{height:100%;max-height:182px;width:100%;object-fit:contain}
+    #software .project-body{padding:20px 24px}
+    #software .project-card p{margin:10px 0 16px;line-height:1.65}
+    #software .project-actions{margin-bottom:12px}
+    #software .project-foot{padding-top:10px}
+    body[data-holiday="christmas"] #software{padding-top:48px}
+    section{scroll-margin-top:165px}
+    @media(max-width:1050px){.nav.shell{gap:18px;min-height:112px}.brand{flex-basis:210px}.brand img{height:92px}.navlinks{gap:13px}.navlinks a{font-size:12px}}
+    @media(max-width:800px){.nav.shell{flex-wrap:wrap;justify-content:space-between;padding:10px 0;gap:10px;width:calc(100% - 30px)}.brand{flex:0 1 42%;min-width:0}.brand img{height:85px}.brand-slogan{font-size:clamp(18px,3.5vw,28px);white-space:normal}.navlinks{width:100%;justify-content:center;margin:0;gap:20px}.topbar{position:relative}section,#software{scroll-margin-top:15px}}
+    @media(max-width:620px){.brand img{height:72px}.navlinks a:not(.nav-cta){display:block}.navlinks{gap:12px}.navlinks a{font-size:11px}#software{padding-top:24px}#software .project-image{height:180px}#software .project-image img{max-height:152px}#software .project-body{padding:18px}}
   </style>
 </head>
-<body>
+<body id="top">
   <header class="topbar">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Obsidian Rift Studios home">
-        <img src="assets/obsidian-rift-logo.png" alt="" width="48" height="48">
-        <span><strong>Obsidian Rift</strong><small>Studios</small></span>
+        <img src="assets/primary_logo_transparent_dark.png" alt="Obsidian Rift Studios" fetchpriority="high">
       </a>
+      <h1 class="brand-slogan">Forged in Code.<br><span class="gradient-text">Built to Perform</span></h1>
       <div class="navlinks">
         <a href="#software">Software</a><a href="#about">Our Studio</a><a href="https://github.com/ObsidianRiftStudios" target="_blank" rel="noopener noreferrer">GitHub</a><a class="nav-cta" href="#contact">Get in touch ↗</a>
       </div>
     </nav>
   </header>
-  <main id="top">
-    <div class="hero shell">
-      <div class="eyebrow"><span class="dot"></span> Independent Software Studio</div>
-      <img class="hero-art" src="assets/obsidian-rift-logo.png" alt="Obsidian Rift Studios logo, a glowing blue and violet obsidian crystal" width="660" height="440" fetchpriority="high">
-      <h1>Forged in code.<br><span class="gradient-text">Built to perform.</span></h1>
-      <p>Independent Linux software built for performance, simplicity, and control. Download TuxQuery and BDView+.</p>
-      <div class="actions"><a class="btn btn-primary" href="#software">Explore our software <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" href="#about">Meet the studio</a></div>
-    </div>
-    <div class="rule"></div>
+  <main>
     <section class="section shell" id="software" aria-labelledby="software-heading">
-      <div class="section-heading"><div class="kicker">Our software</div><h2 id="software-heading">Built for the way you work.</h2><p>Explore our released Linux applications: TuxQuery and BDView+.</p></div>
+      <div class="section-heading"><h2 id="software-heading">Our Software</h2><p>Independent Linux applications built for performance, simplicity, and control.</p></div>
       <div class="project-grid">
         <article class="project-card">
-          <div class="project-image"><img src="assets/tuxquery.png" data-seasonal-logo="tuxquery" alt="TuxQuery official logo" loading="lazy"></div>
+          <div class="project-image"><img src="assets/tuxquery.png" data-seasonal-logo="tuxquery" alt="TuxQuery official logo" loading="eager"></div>
           <div class="project-body">
             <div class="project-top"><h3>TuxQuery</h3><span class="tag tag-released">Released</span></div>
             <div class="version">Version 1.2.3 · Available now</div>
@@ -76,7 +89,7 @@
           </div>
         </article>
         <article class="project-card">
-          <div class="project-image"><img src="assets/bdview-plus.png" alt="BDView+ application icon: iridescent disc, information symbol, and plus sign" loading="lazy"></div>
+          <div class="project-image"><img src="assets/bdview-plus.png" alt="BDView+ application icon: iridescent disc, information symbol, and plus sign" loading="eager"></div>
           <div class="project-body">
             <div class="project-top"><h3>BDView+</h3><span class="tag tag-released">Released</span></div>
             <div class="version">Version 1.0.0 · Available now</div>
