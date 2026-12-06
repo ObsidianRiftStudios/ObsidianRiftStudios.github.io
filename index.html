@@ -60,13 +60,23 @@
     @media(max-width:1050px){.nav.shell{gap:18px;min-height:112px}.brand{flex-basis:210px}.brand img{height:92px}.navlinks{gap:13px}.navlinks a{font-size:12px}}
     @media(max-width:800px){.nav.shell{flex-wrap:wrap;justify-content:space-between;padding:10px 0;gap:10px;width:calc(100% - 30px)}.brand{flex:0 1 42%;min-width:0}.brand img{height:85px}.brand-slogan{font-size:clamp(18px,3.5vw,28px);white-space:normal}.navlinks{width:100%;justify-content:center;margin:0;gap:20px}.topbar{position:relative}section,#software{scroll-margin-top:15px}}
     @media(max-width:620px){.brand img{height:72px}.navlinks a:not(.nav-cta){display:block}.navlinks{gap:12px}.navlinks a{font-size:11px}#software{padding-top:24px}#software .project-image{height:180px}#software .project-image img{max-height:152px}#software .project-body{padding:18px}}
+
+    /* Official horizontal studio logo */
+    .nav.shell{gap:30px}
+    .brand{flex:0 1 380px;min-width:0}
+    .brand img{display:block;width:100%;height:auto;max-height:122px;object-fit:contain;border-radius:0}
+    #contact .contact-panel h2.kicker{font-size:13px;letter-spacing:.2em;line-height:1.4;margin:0 0 14px;font-weight:800}
+    #contact .contact-panel{padding:38px 35px}
+    @media(max-width:1050px){.nav.shell{gap:20px}.brand{flex-basis:300px}.brand img{max-height:100px}}
+    @media(max-width:800px){.nav.shell{gap:12px}.brand{flex:0 1 48%}.brand img{max-height:90px}}
+    @media(max-width:480px){.nav.shell{justify-content:center}.brand{flex:0 1 90%;max-width:330px}.brand-slogan{text-align:center;font-size:20px}#contact .contact-panel{padding:32px 20px}}
   </style>
 </head>
 <body id="top">
   <header class="topbar">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Obsidian Rift Studios home">
-        <img src="assets/primary_logo_transparent_dark.png" alt="Obsidian Rift Studios" fetchpriority="high">
+        <img src="assets/primary_logo_horizontal_transparent_dark.png" alt="Obsidian Rift Studios" width="2172" height="724" fetchpriority="high">
       </a>
       <h1 class="brand-slogan">Forged in Code.<br><span class="gradient-text">Built to Perform</span></h1>
       <div class="navlinks">
@@ -105,7 +115,7 @@
       <div class="about-layout"><div><div class="kicker">The studio</div><h2 id="about-heading">Powerful tools.<br><span class="gradient-text">Purposeful design.</span></h2><p>Obsidian Rift Studios is an independent software development studio creating modern desktop tools with an emphasis on speed, usability, and reliability.</p><p>We believe software should solve real problems without getting in the way. Our projects combine practical functionality with a clean interface and a respect for your computing environment.</p><a class="btn btn-secondary" href="https://github.com/ObsidianRiftStudios" target="_blank" rel="noopener noreferrer">Visit our GitHub ↗</a></div>
       <div class="principles"><div class="principle"><h3><span class="number">01 /</span> Performance matters</h3><p>Responsive tools that make efficient use of the hardware you already own.</p></div><div class="principle"><h3><span class="number">02 /</span> Design with purpose</h3><p>Useful features and thoughtful interfaces, without unnecessary clutter.</p></div><div class="principle"><h3><span class="number">03 /</span> Built to improve</h3><p>Continual refinement guided by real workflows and real users.</p></div></div></div>
     </section>
-    <section class="section shell" id="contact" aria-labelledby="contact-heading"><div class="contact-panel"><div class="kicker">Get in touch</div><h2 id="contact-heading">Have a question or an idea?</h2><p>Whether you're interested in one of our projects or have feedback to share, we'd like to hear from you.</p><div class="actions"><a class="btn btn-primary" href="mailto:support@obsidianrift.net">Email the studio ↗</a><a class="btn btn-secondary" href="https://github.com/ObsidianRiftStudios" target="_blank" rel="noopener noreferrer">Find us on GitHub ↗</a></div></div></section>
+    <section class="section shell" id="contact" aria-labelledby="contact-heading"><div class="contact-panel"><h2 class="kicker" id="contact-heading">Get in touch</h2><p>Whether you're interested in one of our projects or have feedback to share, we'd like to hear from you.</p><div class="actions"><a class="btn btn-primary" href="mailto:support@obsidianrift.net">Email the studio ↗</a><a class="btn btn-secondary" href="https://github.com/ObsidianRiftStudios" target="_blank" rel="noopener noreferrer">Find us on GitHub ↗</a></div></div></section>
   </main>
   <footer class="footer"><div class="shell footer-inner"><div><strong>Obsidian Rift Studios</strong><br>© <span id="year">2026</span> Obsidian Rift Studios. All rights reserved.</div><div class="footer-links"><a href="#software">Software</a><a href="#about">About</a><a href="mailto:support@obsidianrift.net">Support</a><a href="https://github.com/ObsidianRiftStudios" target="_blank" rel="noopener noreferrer">GitHub</a></div></div></footer>
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
