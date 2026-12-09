@@ -151,7 +151,8 @@
     document.querySelectorAll('img[data-seasonal-logo]').forEach(img=>{
       const candidate=new Image();
       candidate.onload=()=>{img.src=candidate.src;};
-      candidate.src=`assets/holidays/${img.dataset.seasonalLogo}/${img.dataset.seasonalLogo}-${holiday}.png`;
+      const fileHoliday = ({'new-year':'newyear','st-patricks':'st_patricks_day','july-4th':'july4th'})[holiday] || holiday;
+      candidate.src=`assets/holidays/${img.dataset.seasonalLogo}/${img.dataset.seasonalLogo}_${fileHoliday}.png`;
     });
     if (!['christmas','winter'].includes(holiday)) return;
     if (holiday==='christmas') {
