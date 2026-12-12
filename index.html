@@ -164,7 +164,9 @@
       const candidate=new Image();
       candidate.onload=()=>{img.src=candidate.src;};
       const fileHoliday = ({'new-year':'newyear','st-patricks':'st_patricks_day','july-4th':'july4th'})[holiday] || holiday;
-      candidate.src=`assets/holidays/${img.dataset.seasonalLogo}/${img.dataset.seasonalLogo}_${fileHoliday}.png`;
+      const program = img.dataset.seasonalLogo;
+      const filename = program === 'tuxmusic' ? `${holiday}.png` : `${program}_${fileHoliday}.png`;
+      candidate.src=`assets/holidays/${program}/${filename}`;
     });
     if (!['christmas','winter'].includes(holiday)) return;
     if (holiday==='christmas') {
